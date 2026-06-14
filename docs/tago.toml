@@ -1,0 +1,10 @@
+title       = "substack"
+baseURL     = "https://substack-cli-cli.tamnd.com/"
+description = "Browse Substack newsletter posts"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/substack-cli-cli"
