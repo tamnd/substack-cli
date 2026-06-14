@@ -8,7 +8,7 @@ import (
 	"syscall"
 
 	"github.com/charmbracelet/fang"
-	"github.com/tamnd/substack-cli-cli/cli"
+	"github.com/tamnd/substack-cli/cli"
 )
 
 func main() {

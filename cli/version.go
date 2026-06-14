@@ -12,12 +12,12 @@ func newVersionCmd() *cobra.Command {
 	cmd := &cobra.Command{
 		Use:   "version",
 		Short: "Print version information",
-		RunE: func(c *cobra.Command, _ []string) error {
+		RunE: func(cmd *cobra.Command, _ []string) error {
 			if short {
-				_, _ = fmt.Fprintln(c.OutOrStdout(), Version)
+				_, _ = fmt.Fprintln(cmd.OutOrStdout(), Version)
 				return nil
 			}
-			_, _ = fmt.Fprintf(c.OutOrStdout(), "substack %s (commit %s, built %s, %s/%s, %s)\n",
+			_, _ = fmt.Fprintf(cmd.OutOrStdout(), "substack %s (commit %s, built %s, %s/%s, %s)\n",
 				Version, Commit, Date, runtime.GOOS, runtime.GOARCH, runtime.Version())
 			return nil
 		},
