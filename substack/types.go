@@ -1,5 +1,26 @@
 package substack
 
+// Publication is the record emitted for the search command.
+type Publication struct {
+	Rank        int    `json:"rank"`
+	Name        string `json:"name"`
+	Title       string `json:"title"`
+	Description string `json:"description"`
+	URL         string `json:"url"`
+}
+
+// searchResp is the JSON shape returned by the Substack search API.
+type searchResp struct {
+	Results []searchResult `json:"results"`
+}
+
+type searchResult struct {
+	Handle      string `json:"handle"`
+	Name        string `json:"name"`
+	Description string `json:"description"`
+	BaseURL     string `json:"base_url"`
+}
+
 // Post is the record emitted for the feed command.
 type Post struct {
 	Rank     int    `json:"rank"`
